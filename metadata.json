@@ -1,0 +1,5 @@
+{
+  "name": "MeteoMood",
+  "description": "Generates subtle moods in graphics, audio, and texts according to the weather in a location you pick on the world map.",
+  "requestFramePermissions": []
+}
